@@ -1,0 +1,5 @@
+credentials.json
+token.json
+deleted_log.txt
+__pycache__/
+*.pyc
